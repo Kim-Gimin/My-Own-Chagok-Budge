@@ -25,11 +25,19 @@
 
 [릴리스 목록](https://github.com/Kim-Gimin/My-Own-Chagok-Budge/releases)에는 0.1.0부터 총36개 버전·보관판이 있습니다. 0.8.10 이전은 변경 내용과 소스 다운로드를 제공하는 보관용 릴리스이며, 설치 APK는0.8.11 이후 배포물에서 제공합니다. 0.7.0·0.8.0은 복구 소스로 표시합니다.
 
+## 예시 화면
+
+실제 1.0.0 앱을 전용 에뮬레이터에서 **가상 거래·예산**으로 실행한 화면입니다. 개인 이름·회사 정보는 포함하지 않았습니다. [전체 11장과 설정 항목 보기](docs/screenshots/README.md)에서 홈·달력·내역·통계·추이·하단 메뉴 편집과 설정 상단/중단/하단을 확인할 수 있습니다.
+
+| 하단 메뉴 편집 | 수입·지출·저축·투자 비교 | 설정 항목 |
+|---|---|---|
+| <img src="docs/screenshots/1.0.0/07-bottom-nav-editor.png" width="230" alt="하단 메뉴 편집 — 가상 데이터"> | <img src="docs/screenshots/1.0.0/05-type-comparison.png" width="230" alt="네 유형 비교 — 가상 데이터"> | <img src="docs/screenshots/1.0.0/10-settings-middle.png" width="230" alt="설정 — 홈 화면·하단 메뉴·상세 분류·시작 화면·글꼴"> |
+
 ## 공개 데이터 원칙
 
 **실제 사용자 사례·금액·장부·백업은 공개하지 않습니다.** 설명서, 앱 도움말, 엑셀 예시와 테스트는 가상 데이터만 사용합니다. 과거 소스 태그도 같은 기준으로 정리했습니다. 원본 과거 문서·APK·양식은 공개 자료에서 제외했습니다.
 
-1.0.0은 설정·메뉴의 **하단 메뉴 편집**으로 메뉴의 기능 3~6개를 하단에 놓고 끌어서 순서를 바꿉니다. 예산·목표·반복, 월별 추이, 기초자산, 저축 해지·배분도 하단에 넣을 수 있습니다. 업데이트 직후에는 기존 하단 6개가 그대로이고, 취소하면 바뀌지 않으며 기본 배치로 되돌릴 수 있습니다. 원본 서명 APK를 [v1.0.0 Release](https://github.com/Kim-Gimin/My-Own-Chagok-Budge/releases/tag/v1.0.0)에 게시했으며 기존 앱을 삭제하지 않고 설치해 업데이트합니다. JVM1,788개·빌드·인증서 검증을 통과했고 Android 실행·업데이트 설치 검사는 미실시입니다. [검증 범위](docs/BOTTOM_NAV_VALIDATION.md)를 확인할 수 있습니다.
+1.0.0은 설정·메뉴의 **하단 메뉴 편집**으로 메뉴의 기능 3~6개를 하단에 놓고 끌어서 순서를 바꿉니다. 예산·목표·반복, 월별 추이, 기초자산, 저축 해지·배분도 하단에 넣을 수 있습니다. 업데이트 직후에는 기존 하단 6개가 그대로이고, 취소하면 바뀌지 않으며 기본 배치로 되돌릴 수 있습니다. 원본 서명 APK를 [v1.0.0 Release](https://github.com/Kim-Gimin/My-Own-Chagok-Budge/releases/tag/v1.0.0)에 게시했으며 기존 앱을 삭제하지 않고 설치해 업데이트합니다. JVM1,788개·빌드·인증서 검증을 통과했습니다. 후속 전용 에뮬레이터의 화면 실행·캡처를 확인했으며 전체 자동 회귀·큰 글꼴·업데이트 설치 검사는 미실시입니다. [검증 범위](docs/BOTTOM_NAV_VALIDATION.md)를 확인할 수 있습니다.
 
 APK는 Git 소스 이력 대신 [GitHub Release](https://github.com/Kim-Gimin/My-Own-Chagok-Budge/releases/latest)에 첨부합니다. 최신 빈 입력 양식은 [chagok-input-1.0.0.xlsx](templates/chagok-input-1.0.0.xlsx)입니다.
 
